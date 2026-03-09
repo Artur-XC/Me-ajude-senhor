@@ -153,6 +153,7 @@
             MaximizeBox = false;
             Name = "Form1";
             Text = "Form1";
+            Load += Form1_Load;
             ((System.ComponentModel.ISupportInitialize)Num_Altura).EndInit();
             ((System.ComponentModel.ISupportInitialize)Num_Peso).EndInit();
             ResumeLayout(false);

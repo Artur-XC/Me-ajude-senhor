@@ -9,7 +9,7 @@ namespace Me_ajude_senhor
 
         private void label5_Click(object sender, EventArgs e)
         {
-            
+
         }
 
         private void Num_Altura_ValueChanged(object sender, EventArgs e)
@@ -36,18 +36,23 @@ namespace Me_ajude_senhor
             else
                 return "Obesidade grau 3";
         }
-       private void BT_calcular_Click(object sender, EventArgs e)
-{
-    double altura, peso, imc;
+        private void BT_calcular_Click(object sender, EventArgs e)
+        {
+            double altura, peso, imc;
 
-    altura = (double)Num_Altura.Value;
-    peso = (double)Num_Peso.Value;
+            altura = (double)Num_Altura.Value;
+            peso = (double)Num_Peso.Value;
 
-    imc = peso / Math.Pow(altura, 2);
+            imc = peso / Math.Pow(altura, 2);
 
-    string classe = ClassificarIMC(imc);
+            string classe = ClassificarIMC(imc);
 
-    lbl_IMC.Text = $"IMC: {imc:F2} kg/m² - {classe}";
-}
+            lbl_IMC.Text = $"IMC: {imc:F2} kg/m² - {classe}";
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+            MessageBox.Show("Bem-Vindo á calculadora de IMC");
+        }
     }
 }
