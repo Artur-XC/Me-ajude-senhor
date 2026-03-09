@@ -48,7 +48,7 @@
             BT_calcular.Name = "BT_calcular";
             BT_calcular.Size = new Size(100, 37);
             BT_calcular.TabIndex = 0;
-            BT_calcular.Text = "Calcular";
+            BT_calcular.Text = "&Calcular";
             BT_calcular.UseVisualStyleBackColor = true;
             BT_calcular.Click += BT_calcular_Click;
             // 
@@ -60,9 +60,8 @@
             Num_Altura.Location = new Point(311, 107);
             Num_Altura.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             Num_Altura.Name = "Num_Altura";
-            Num_Altura.Size = new Size(120, 32);
+            Num_Altura.Size = new Size(123, 32);
             Num_Altura.TabIndex = 2;
-            Num_Altura.ValueChanged += Num_Altura_ValueChanged;
             // 
             // Num_Peso
             // 
@@ -71,9 +70,8 @@
             Num_Peso.Font = new Font("Segoe UI", 14F);
             Num_Peso.Location = new Point(311, 156);
             Num_Peso.Name = "Num_Peso";
-            Num_Peso.Size = new Size(120, 32);
+            Num_Peso.Size = new Size(123, 32);
             Num_Peso.TabIndex = 3;
-            Num_Peso.ValueChanged += Num_Peso_ValueChanged;
             // 
             // label1
             // 
@@ -122,7 +120,6 @@
             label5.Size = new Size(32, 25);
             label5.TabIndex = 8;
             label5.Text = "kg";
-            label5.Click += label5_Click;
             // 
             // label6
             // 
@@ -139,7 +136,7 @@
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.ActiveCaption;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(803, 414);
             Controls.Add(label6);
             Controls.Add(label5);
             Controls.Add(lblClassificação);
@@ -153,6 +150,7 @@
             MaximizeBox = false;
             Name = "Form1";
             Text = "Form1";
+            FormClosing += Form1_FormClosing;
             Load += Form1_Load;
             ((System.ComponentModel.ISupportInitialize)Num_Altura).EndInit();
             ((System.ComponentModel.ISupportInitialize)Num_Peso).EndInit();

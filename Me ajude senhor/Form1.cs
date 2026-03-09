@@ -7,20 +7,6 @@ namespace Me_ajude_senhor
             InitializeComponent();
         }
 
-        private void label5_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void Num_Altura_ValueChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void Num_Peso_ValueChanged(object sender, EventArgs e)
-        {
-
-        }
         private string ClassificarIMC(double imc)
         {
             if (imc < 18.5)
@@ -36,6 +22,7 @@ namespace Me_ajude_senhor
             else
                 return "Obesidade grau 3";
         }
+
         private void BT_calcular_Click(object sender, EventArgs e)
         {
             double altura, peso, imc;
@@ -53,6 +40,14 @@ namespace Me_ajude_senhor
         private void Form1_Load(object sender, EventArgs e)
         {
             MessageBox.Show("Bem-Vindo á calculadora de IMC");
+        }
+        private void Form1_FormClosing(object sender, FormClosingEventArgs e)
+        {
+            DialogResult r = MessageBox.Show("Deseja mesmo fechar?",
+                             "Calculadora de IMC",
+                             MessageBoxButtons.YesNo);
+            if (r == DialogResult.No)
+                e.Cancel = true;
         }
     }
 }
